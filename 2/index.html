@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURUM Motors — the UAE's premium used-car marketplace. Discover inspected, warrantied pre-owned cars from trusted dealers and private sellers in Dubai, Abu Dhabi and across the Emirates.">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>AURUM Motors — Premium Used Cars in the UAE</title>
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AURUM Motors">
+  <meta property="og:title" content="AURUM Motors — Premium Used Cars in the UAE">
+  <meta property="og:description" content="Hand-picked, inspected and ready to drive. Explore premium pre-owned vehicles from trusted sellers across the UAE.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://aurum-motors.example/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#app" data-i18n="a11y.skip">Skip to content</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span data-i18n="topbar.location">Dubai, United Arab Emirates</span>
+      </span>
+      <span class="topbar-item topbar-hours">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span data-i18n="footer.hours">Sat–Thu, 9:00–20:00</span>
+      </span>
+      <a class="topbar-item topbar-phone" href="tel:+97145550182">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span dir="ltr">+971 4 555 0182</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#/home" class="brand" aria-label="AURUM Motors — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <path d="M10 38 24 8l14 30h-6.6L24 20.4 16.6 38H10Z" fill="currentColor"/>
+            <path d="M19.4 29h9.2l2.9 6H16.5l2.9-6Z" fill="#2f7bff"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AURUM</span>
+          <span class="brand-sub" data-i18n="brand.taglineShort">Premium pre-owned · UAE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#/home" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="#/cars" data-nav="cars" data-i18n="nav.cars">Browse cars</a>
+        <a href="#/about" data-nav="about" data-i18n="nav.about">About us</a>
+        <a href="#/contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        <a href="#/faq" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" id="lang-switch">
+          <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Language">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+            <span id="lang-current">EN</span>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="menu" aria-labelledby="lang-btn">
+            <button type="button" role="menuitem" data-lang="en"><span class="lang-flag">EN</span><span>English</span></button>
+            <button type="button" role="menuitem" data-lang="ru"><span class="lang-flag">RU</span><span>Русский</span></button>
+            <button type="button" role="menuitem" data-lang="ar"><span class="lang-flag">AR</span><span>العربية</span></button>
+          </div>
+        </div>
+
+        <a href="#/favorites" class="header-icon-btn" id="favorites-link" aria-label="Favorites" data-i18n-aria="header.favorites">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          <span class="count-badge" id="favorites-count" hidden>0</span>
+        </a>
+
+        <div class="header-auth" id="header-auth"></div>
+
+        <a href="#/sell" class="btn btn-primary btn-sm header-sell" data-i18n="header.sell">Sell your car</a>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#/home" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="#/cars" data-nav="cars" data-i18n="nav.cars">Browse cars</a>
+        <a href="#/about" data-nav="about" data-i18n="nav.about">About us</a>
+        <a href="#/contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        <a href="#/faq" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+      <div class="mobile-auth" id="mobile-auth"></div>
+      <a href="#/sell" class="btn btn-primary btn-block" data-i18n="header.sell">Sell your car</a>
+    </div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#/home" class="brand brand-light" aria-label="AURUM Motors">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48">
+              <path d="M10 38 24 8l14 30h-6.6L24 20.4 16.6 38H10Z" fill="currentColor"/>
+              <path d="M19.4 29h9.2l2.9 6H16.5l2.9-6Z" fill="#2f7bff"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">AURUM</span>
+            <span class="brand-sub" data-i18n="brand.taglineShort">Premium pre-owned · UAE</span>
+          </span>
+        </a>
+        <p class="footer-tagline" data-i18n="footer.tagline">The UAE's marketplace for exceptional pre-owned cars.</p>
+
+        <form class="footer-newsletter" id="newsletter-form" novalidate>
+          <label class="footer-newsletter-title" for="newsletter-email" data-i18n="footer.newsletter.title">Marketplace updates</label>
+          <p class="footer-newsletter-text" data-i18n="footer.newsletter.text">New arrivals and price drops, once a week.</p>
+          <div class="footer-newsletter-row">
+            <input type="email" id="newsletter-email" data-i18n-ph="footer.newsletter.ph" placeholder="Your email address" autocomplete="email">
+            <button type="submit" class="btn btn-accent btn-sm" data-i18n="footer.newsletter.button">Subscribe</button>
+          </div>
+          <p class="footer-newsletter-msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.browse">Browse</h3>
+        <ul>
+          <li><a href="#/cars" data-i18n="nav.cars">Browse cars</a></li>
+          <li><a href="#/cars?category=suv" data-i18n="cat.suv">SUVs</a></li>
+          <li><a href="#/cars?fuel=electric" data-i18n="cat.electric">Electric cars</a></li>
+          <li><a href="#/cars?category=luxury" data-i18n="cat.luxury">Luxury cars</a></li>
+          <li><a href="#/cars?sort=price-desc" data-i18n="footer.premium">Premium collection</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.company">Company</h3>
+        <ul>
+          <li><a href="#/about" data-i18n="nav.about">About us</a></li>
+          <li><a href="#/contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="#/sell" data-i18n="nav.sell">Sell your car</a></li>
+          <li><a href="#/faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#/privacy" data-i18n="nav.privacy">Privacy policy</a></li>
+          <li><a href="#/terms" data-i18n="nav.terms">Terms &amp; conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.contact">Contact</h3>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-i18n="footer.address">Sheikh Zayed Road, Dubai, UAE</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+            <a href="tel:+97145550182" dir="ltr">+971 4 555 0182</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <a href="mailto:hello@aurum.ae">hello@aurum.ae</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span data-i18n="footer.hours">Sat–Thu, 9:00–20:00</span>
+          </li>
+        </ul>
+
+        <div class="footer-social">
+          <a href="#/contact" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+          </a>
+          <a href="#/contact" class="social-btn" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg>
+          </a>
+          <a href="#/contact" class="social-btn" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#/contact" class="social-btn" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5a8.5 8.5 0 1 1 16-4Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span id="footer-copy" data-i18n="footer.copyright">© AURUM Motors. All rights reserved.</span>
+        <span class="footer-demo" data-i18n="footer.disclaimer">Demo marketplace · Vehicle data and photography are for demonstration.</span>
+        <div class="footer-legal">
+          <a href="#/privacy" data-i18n="nav.privacy">Privacy policy</a>
+          <a href="#/terms" data-i18n="nav.terms">Terms &amp; conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <div class="route-loader" id="route-loader" aria-hidden="true"></div>
+
+  <script src="translations/en.js"></script>
+  <script src="translations/ru.js"></script>
+  <script src="translations/ar.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/vehicles.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/listing-form.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
