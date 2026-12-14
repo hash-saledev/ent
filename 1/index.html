@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Poliform — premium Italian furniture. Sofas, armchairs, tables and storage, designed to last generations.">
+    <title>Poliform — Italian Furniture</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============ ANNOUNCEMENT ============ -->
+    <div class="announcement">
+        <span data-i18n="announce">Complimentary design consultation worldwide</span>
+    </div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner container">
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <a href="#/home" class="logo" aria-label="Poliform home">Poliform</a>
+
+            <nav class="nav" id="main-nav" aria-label="Main">
+                <a href="#/home" data-nav="home" data-i18n="nav.home">Home</a>
+                <a href="#/catalog" data-nav="catalog" data-i18n="nav.catalog">Catalog</a>
+                <a href="#/about" data-nav="about" data-i18n="nav.about">About</a>
+                <a href="#/contacts" data-nav="contacts" data-i18n="nav.contacts">Contacts</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-switch" id="lang-switch">
+                    <button class="lang-current" id="lang-current" aria-haspopup="true" aria-expanded="false">
+                        <span id="lang-code">EN</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+                    </button>
+                    <div class="lang-menu" id="lang-menu" role="menu">
+                        <button class="lang-option" data-lang="en" role="menuitem">
+                            <span>English</span><span class="lang-tag">EN</span>
+                        </button>
+                        <button class="lang-option" data-lang="ru" role="menuitem">
+                            <span>Русский</span><span class="lang-tag">RU</span>
+                        </button>
+                        <button class="lang-option" data-lang="ar" role="menuitem">
+                            <span>العربية</span><span class="lang-tag">AR</span>
+                        </button>
+                    </div>
+                </div>
+
+                <button class="icon-btn" id="open-login" aria-label="Sign in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </button>
+                <button class="icon-btn" id="open-wishlist" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    <span class="icon-badge" id="wishlist-badge" hidden>0</span>
+                </button>
+                <button class="icon-btn" id="open-cart" aria-label="Cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="icon-badge" id="cart-badge" hidden>0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ APP ============ -->
+    <main id="app" class="app"></main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#/home" class="logo logo-light">Poliform</a>
+                <p class="footer-tagline" data-i18n="footer.tagline">Italian furniture, designed to last generations.</p>
+
+                <form class="newsletter" id="newsletter-form">
+                    <label class="newsletter-label" for="newsletter-email" data-i18n="newsletter.title">Newsletter</label>
+                    <p class="newsletter-text" data-i18n="newsletter.text">New collections and design stories, once a month.</p>
+                    <div class="newsletter-row">
+                        <input type="email" id="newsletter-email" required data-i18n-ph="footer.emailPh" placeholder="Your email">
+                        <button type="submit" class="btn btn-white" data-i18n="footer.subscribe">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="footer-col">
+                <h4 data-i18n="footer.shop">Shop</h4>
+                <ul>
+                    <li><a href="#/catalog" data-i18n="nav.catalog">Catalog</a></li>
+                    <li><a href="#/catalog?cat=sofas" data-i18n="cat.sofas">Sofas</a></li>
+                    <li><a href="#/catalog?cat=armchairs" data-i18n="cat.armchairs">Armchairs</a></li>
+                    <li><a href="#/catalog?cat=tables" data-i18n="cat.tables">Tables</a></li>
+                    <li><a href="#/catalog?cat=storage" data-i18n="cat.storage">Storage</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 data-i18n="footer.company">Company</h4>
+                <ul>
+                    <li><a href="#/about" data-i18n="nav.about">About</a></li>
+                    <li><a href="#/contacts" data-i18n="nav.contacts">Contacts</a></li>
+                    <li><a href="#/contacts" data-i18n="contacts.showrooms">Showrooms</a></li>
+                    <li><a href="#/about" data-i18n="footer.privacy">Privacy</a></li>
+                    <li><a href="#/about" data-i18n="footer.terms">Terms</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 data-i18n="footer.contactTitle">Contact</h4>
+                <ul class="footer-contact">
+                    <li>Via della Spiga 28, Milano</li>
+                    <li><a href="tel:+390212345678">+39 02 1234 5678</a></li>
+                    <li><a href="mailto:hello@poliform-demo.com">hello@poliform-demo.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <span data-i18n="footer.rights">© 2026 Poliform S.p.A. All rights reserved.</span>
+            <span class="footer-note">Demo store · Unsplash images</span>
+        </div>
+    </footer>
+
+    <!-- ============ LOGIN MODAL ============ -->
+    <div class="modal" id="login-modal" aria-hidden="true">
+        <div class="modal-panel modal-small" role="dialog" aria-modal="true" aria-labelledby="login-title">
+            <button class="modal-close" data-close="login-modal" aria-label="Close">&times;</button>
+            <span class="modal-kicker">Poliform</span>
+            <h2 id="login-title" data-i18n="login.title">Sign in</h2>
+            <form id="login-form" novalidate>
+                <div class="field">
+                    <label for="login-email" data-i18n="login.email">Email</label>
+                    <input type="email" id="login-email" required autocomplete="email">
+                </div>
+                <div class="field">
+                    <label for="login-password" data-i18n="login.password">Password</label>
+                    <input type="password" id="login-password" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="login.submit">Sign in</button>
+                <p class="modal-note" data-i18n="login.note">Demo only — no data is sent.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============ CART MODAL ============ -->
+    <div class="modal" id="cart-modal" aria-hidden="true">
+        <div class="modal-panel modal-cart" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <button class="modal-close" data-close="cart-modal" aria-label="Close">&times;</button>
+            <h2 id="cart-title" data-i18n="cart.title">Your cart</h2>
+            <div class="cart-body" id="cart-body"></div>
+            <div class="cart-foot" id="cart-foot"></div>
+        </div>
+    </div>
+
+    <!-- ============ WISHLIST MODAL ============ -->
+    <div class="modal" id="wishlist-modal" aria-hidden="true">
+        <div class="modal-panel modal-cart" role="dialog" aria-modal="true" aria-labelledby="wishlist-title">
+            <button class="modal-close" data-close="wishlist-modal" aria-label="Close">&times;</button>
+            <h2 id="wishlist-title" data-i18n="wishlist.title">Wishlist</h2>
+            <div class="cart-body" id="wishlist-body"></div>
+        </div>
+    </div>
+
+    <!-- ============ TOAST ============ -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
